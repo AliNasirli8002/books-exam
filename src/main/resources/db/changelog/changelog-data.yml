@@ -1,0 +1,18 @@
+databaseChangeLog:
+  - changeSet:
+      id: seed-test-data
+      author: admin
+      changes:
+        - insert:
+            tableName: users
+            columns:
+              - column: { name: id, valueNumeric: 1 }
+              - column: { name: username, value: "john_doe" }
+              - column: { name: active, valueBoolean: true }
+              - column: { name: role, value: "USER" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 1 }
+              - column: { name: title, value: "Java Programming" }
+              - column: { name: available_copies, valueNumeric: 5 }
