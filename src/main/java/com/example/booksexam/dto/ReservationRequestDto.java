@@ -5,5 +5,5 @@ import lombok.Data;
 @Data
 public class ReservationRequestDto {
     private Long userId;
-    private Long bookId;
+    private Long movieId;
 }
