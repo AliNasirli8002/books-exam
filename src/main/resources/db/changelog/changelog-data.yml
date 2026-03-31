@@ -1,18 +1,17 @@
 databaseChangeLog:
   - changeSet:
-      id: seed-test-data
-      author: admin
+      id: seed-data-1
+      author: system
       changes:
         - insert:
             tableName: users
             columns:
-              - column: { name: id, valueNumeric: 1 }
-              - column: { name: username, value: "john_doe" }
-              - column: { name: active, valueBoolean: true }
-              - column: { name: role, value: "USER" }
+              - column: { name: name, value: "Admin User" }
+              - column: { name: role, value: "ADMIN" }
+              - column: { name: active, value: true }
         - insert:
-            tableName: books
+            tableName: movies
             columns:
-              - column: { name: id, valueNumeric: 1 }
-              - column: { name: title, value: "Java Programming" }
-              - column: { name: available_copies, valueNumeric: 5 }
+              - column: { name: title, value: "Inception" }
+              - column: { name: total_seats, value: 50 }
+              - column: { name: available_seats, value: 50 }

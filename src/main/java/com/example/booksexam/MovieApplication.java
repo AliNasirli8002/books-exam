@@ -6,9 +6,9 @@ import org.springframework.scheduling.annotation.EnableScheduling;
 
 @SpringBootApplication
 @EnableScheduling
-public class BooksExamApplication {
+public class MovieApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(BooksExamApplication.class, args);
+        SpringApplication.run(MovieApplication.class, args);
     }
 }

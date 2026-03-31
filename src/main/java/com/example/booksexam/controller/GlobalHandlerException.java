@@ -2,7 +2,7 @@ package com.example.booksexam.controller;
 
 import com.example.booksexam.dto.ErrorResponse;
 import com.example.booksexam.exception.LimitExceededException;
-import com.example.booksexam.exception.NoStockAvailableException;
+import com.example.booksexam.exception.NoSeatsAvailableException;
 import com.example.booksexam.exception.ResourceNotFoundException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.ResponseStatus;
@@ -21,10 +21,10 @@ public class GlobalHandlerException {
         return new ErrorResponse("resource.not.found", e.getMessage());
     }
 
-    @ExceptionHandler(NoStockAvailableException.class)
+    @ExceptionHandler(NoSeatsAvailableException.class)
     @ResponseStatus(BAD_REQUEST)
-    public ErrorResponse handleException(NoStockAvailableException e) {
-        return new ErrorResponse("no.stock.available", e.getMessage());
+    public ErrorResponse handleException(NoSeatsAvailableException e) {
+        return new ErrorResponse("no.seats.available", e.getMessage());
     }
 
     @ExceptionHandler(LimitExceededException.class)
